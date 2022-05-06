@@ -6,5 +6,5 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.0.1
 
 * Initial release of the Data Validation App
-* The App provides the user interface to perform data validation in a DCC (rules to validate the data are passed to the App)
+* The App provides the user interface to perform data validation in a DCC (rules to validate are passed to the App)
 * The App provides an API to perform data validation in a headless state (no user interface)
