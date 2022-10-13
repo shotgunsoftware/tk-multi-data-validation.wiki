@@ -3,6 +3,24 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.2
+**2022-Oct-13**
+
+* Add abstract method that subclass must implement to sanitize values returned by check (validate) functions
+* Add option to pre validate before executing a rule's fix
+* Pass error data consistently to fix/action functions
+* Improve error and warning messages displayed for rules
+* Improve dependency handling.
+* Add a hook to customize the app display
+* Clean and style the overlay widget
+* Show message based on if a group item is selected
+* Show warning messages in details overlay
+* Allow docking of the app
+* Replace 'kwargs' property with 'get_kwargs' that is a function that returns dynamic dict of keyword arguments
+* Modify the 'Show Details' menu action to toggle Show/Hide based on if the details is showing or not
+* Add custom exception class for specific data validation errors
+* Allow validate/fix rules by grouping
+
 # v0.1.1
 
 * Improve handling resolving data validation that have dependencies
