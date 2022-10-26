@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.3
+**2022-Oct-26**
+
+* Return specific brush for item and group item
+* Return None instead of an empty list for errors
+* Handle special case where rule does not have a check but does have a fix
+* Fix logic for details overlay message
+* Extend unit test coverage
+
 # v0.1.2
 **2022-Oct-13**
 
