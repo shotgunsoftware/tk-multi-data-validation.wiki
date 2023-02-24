@@ -3,6 +3,23 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.4
+**2023-Feb-24**
+
+* Fix retry attempt to resolve all rules.
+    * Sometimes executing a fix for a rule may introduce new errors to rules that have already been "fixed". Dependencies can be set up to avoid this issue but we will also try to be smart and attempt to retry to resolve. In the event that we retry to resolve, we need to fetch dependencies since this time around we do not have all rules available, only the error rules
+
+
+* Allow creating a notifier when creating the manager.
+
+    * Allow creating a notifier when creating the manager.
+    * Notifier is required to send signals from manager to the widget.
+    * Wrap imports that use Qt in try/except for pytests to work.
+
+
+* Only add the dependency if it is included in the settings and there is data for it.
+
+
 # v0.1.3
 **2022-Oct-26**
 
