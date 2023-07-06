@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.5
+**2023-Jul-6**
+
+## What's Changed
+* Improvements to loading rule logic
+* Alias Viewport not refreshed after running some fixes
+
+**Full Changelog**: https://github.com/shotgunsoftware/tk-multi-data-validation/compare/v0.1.4...v0.1.5
+
 # v0.1.4
 **2023-Feb-24**
 
