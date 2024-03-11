@@ -3,6 +3,12 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.6
+**2024-Mar-11**
+
+* Fix filter save/restore
+* Add app settings for display name and dialog/panel mode
+
 # v0.1.5
 **2023-Jul-6**
 
